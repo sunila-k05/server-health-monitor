@@ -1,0 +1,15 @@
+===== SERVER HEALTH REPORT =====
+Date: Sat Feb  7 11:50:19 IST 2026
+Hostname: SUNIL
+-------------------------------
+Disk Usage: 1%
+Memory Usage: 20%
+CPU Load: 0.08
+ALERT: Service ssh is NOT running
+Recent Errors from Logs:
+Feb  7 11:50:18 SUNIL k3s[228]: E0207 11:50:18.168305     228 kuberuntime_manager.go:1449] "Unhandled Error" err="container server start failed in pod cartservice-7b69698887-5fm2p_default(79b2f932-c4c6-4c32-84b5-2c2f9e80b999): ErrImagePull: failed to pull and unpack image \"docker.io/library/cartservice:latest\": failed to resolve reference \"docker.io/library/cartservice:latest\": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed"
+Feb  7 11:50:18 SUNIL k3s[228]: E0207 11:50:18.168392     228 pod_workers.go:1324] "Error syncing pod, skipping" err="failed to \"StartContainer\" for \"server\" with ErrImagePull: \"failed to pull and unpack image \\\"docker.io/library/cartservice:latest\\\": failed to resolve reference \\\"docker.io/library/cartservice:latest\\\": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed\"" pod="default/cartservice-7b69698887-5fm2p" podUID="79b2f932-c4c6-4c32-84b5-2c2f9e80b999"
+Feb  7 11:50:18 SUNIL k3s[228]: E0207 11:50:18.173363     228 log.go:32] "PullImage from image service failed" err="rpc error: code = Unknown desc = failed to pull and unpack image \"docker.io/library/paymentservice:latest\": failed to resolve reference \"docker.io/library/paymentservice:latest\": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed" image="paymentservice:latest"
+Feb  7 11:50:18 SUNIL k3s[228]: E0207 11:50:18.173600     228 kuberuntime_manager.go:1449] "Unhandled Error" err="container server start failed in pod paymentservice-85c5fd7b5d-tklcp_default(fa7b7833-e45a-487e-831a-a65ac15845b2): ErrImagePull: failed to pull and unpack image \"docker.io/library/paymentservice:latest\": failed to resolve reference \"docker.io/library/paymentservice:latest\": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed"
+Feb  7 11:50:18 SUNIL k3s[228]: E0207 11:50:18.173659     228 pod_workers.go:1324] "Error syncing pod, skipping" err="failed to \"StartContainer\" for \"server\" with ErrImagePull: \"failed to pull and unpack image \\\"docker.io/library/paymentservice:latest\\\": failed to resolve reference \\\"docker.io/library/paymentservice:latest\\\": pull access denied, repository does not exist or may require authorization: server message: insufficient_scope: authorization failed\"" pod="default/paymentservice-85c5fd7b5d-tklcp" podUID="fa7b7833-e45a-487e-831a-a65ac15845b2"
+===== END OF REPORT =====
